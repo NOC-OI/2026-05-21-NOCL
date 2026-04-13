@@ -60,7 +60,7 @@ title: "Data Analysis and Visualization in Python using Pandas: ESCES Intermedia
 # in The Carpentries Incubator).
 #
 # For an Incubator workshop, uncomment the line below and add the URL of the lesson site.
- incubator_lesson_site: "https://nerc-esces.github.io/python-intermediate-esces/"
+incubator_lesson_site: "https://nerc-esces.github.io/python-intermediate-esces/"
 #
 # For an Incubator workshop, uncomment the line below and add the URL of your pre-workshop survey
 # incubator_pre_survey: "put the URL of your pre-workshop survey here"
